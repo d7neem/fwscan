@@ -4,23 +4,31 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "fwscan-cli"
-version = "0.1.0"
-description = "Lightweight zero-dependency CLI for scanning firmware images for embedded file signatures and printable strings."
+version = "0.2.0"
+description = "Zero-dependency CLI for firmware image inspection: signature detection, ELF/U-Boot header parsing, Shannon entropy analysis, indicator extraction, and safe payload unpacking."
 readme = "README.md"
 license = {text = "MIT"}
 requires-python = ">=3.9"
-keywords = ["firmware", "binary", "signatures", "cli", "iot", "embedded"]
+keywords = ["firmware", "binary", "entropy", "elf", "uboot", "signatures", "cli", "iot", "embedded"]
 classifiers = [
   "Development Status :: 4 - Beta",
   "Environment :: Console",
   "Intended Audience :: Developers",
+  "Intended Audience :: Information Technology",
   "License :: OSI Approved :: MIT License",
   "Programming Language :: Python :: 3",
   "Programming Language :: Python :: 3.9",
   "Programming Language :: Python :: 3.10",
   "Programming Language :: Python :: 3.11",
   "Programming Language :: Python :: 3.12",
+  "Topic :: Security",
+  "Topic :: Software Development :: Embedded Systems",
 ]
+
+[project.urls]
+Homepage = "https://github.com/d7neem/fwscan"
+Repository = "https://github.com/d7neem/fwscan"
+Issues = "https://github.com/d7neem/fwscan/issues"
 
 [project.scripts]
 fwscan = "fwscan.cli:main"
